@@ -1,0 +1,143 @@
+:root {
+    --milano-greyBlue: rgb(183, 214, 215);    
+    --milano-blue: #07538a;
+    --milano-turchese: #08a1ae;
+    --milano-darkBlue: #1D3557
+}
+
+html, body{
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family:"Inter", sans-serif;
+    background-color: var(--milano-greyBlue);
+    text-align: center;
+    color:var(--milano-darkBlue);
+
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('./media/milano.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    width: 100vw;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px; 
+}
+
+.hero-box{
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px rgb(183, 214, 215), -2px -2px 5px rgb(183, 214, 215);
+    padding: 1.5rem 2rem;
+}
+
+@media (max-width: 700px){
+    .hero{
+        height: 100vh;
+    }
+   .hero-box{
+    max-width: 90vw;
+    padding: 1rem 0.4rem;
+   }
+}
+
+/* Activities Section */
+
+.activities{
+    margin-bottom: 30px;
+    font-size: large;
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    gap: 2rem;
+    margin-top: 40px;
+}
+
+.activity-img{
+    border: 2px solid var(--milano-darkBlue);
+    border-radius: 50%;
+}
+
+.activity-card{
+    background-color: var(--milano-turchese);
+    border: 2px solid var(--milano-darkBlue);
+    border-radius: 20px;
+    padding: 1.2rem 1rem 1.7rem 1rem;
+    box-sizing: border-box;
+    margin: 0 1rem;
+}
+
+.activity-card:hover{
+    background-color: var(--milano-blue);
+    color: var(--milano-greyBlue);
+    transform: scale(1.05);
+    transition: 0.3s;
+    text-align: center;
+}
+
+@media (max-width: 700px){
+    .container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .activity-card{
+        margin: 1.2rem 0;
+        max-width: 94vw;
+        width: 340px;
+    }
+}
+
+/* Guide Section */
+
+.guide-container{
+    margin-top: 50px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.guide-card{
+    display: flex;
+    align-items: center;
+    max-width: 650px;
+    gap: 2rem;
+}
+
+.guide-img{
+    border-radius: 50%;
+}
+
+.guide-text:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+@media (max-width: 700px){
+    .guide-card{
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .guide-text{
+        max-width: 90vw;
+        width: 100%;
+        line-height: 1.4;
+    }
+
+    .guide-img{
+        max-width: 140px;
+    }
+}
